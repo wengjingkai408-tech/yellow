@@ -1,4 +1,4 @@
-const slideCount = 15;
+const slideCount = 16;
 
 const standardSlide = (id) => ({
   src: `assets/slides-webp/slide-${id}.webp`,
@@ -36,31 +36,40 @@ const readableSlide = (pageNumber, label) => ({
 });
 
 const slides = [
-  ...Array.from({ length: 4 }, (_, index) => (
-    standardSlide(String(index + 1).padStart(2, "0"))
+  standardSlide("01"),
+  {
+    src: "assets/slides-webp/slide-latest.webp",
+    srcMobile: "assets/slides-mobile/slide-latest.webp",
+    srcFallback: "assets/slides/slide-latest.png",
+    thumb: "assets/thumbs-webp/slide-latest.webp",
+    kind: "slide",
+    label: "第 2 页 最新进展",
+  },
+  ...Array.from({ length: 3 }, (_, index) => (
+    standardSlide(String(index + 2).padStart(2, "0"))
   )),
-  photoSlide("05", "第 5 页 现场照片一"),
-  photoSlide("06", "第 6 页 现场照片二"),
+  photoSlide("05", "第 6 页 现场照片一"),
+  photoSlide("06", "第 7 页 现场照片二"),
   ...Array.from({ length: 4 }, (_, index) => (
     standardSlide(String(index + 5).padStart(2, "0"))
   )),
   evidenceSlide(
     "confrontation",
     "assets/evidence/thumbs/confrontation-thumb.webp",
-    "第 9 页 对峙现场",
+    "第 12 页 对峙现场",
   ),
   evidenceSlide(
     "judgment-cover",
     "assets/evidence/thumbs/judgment-cover-thumb.webp",
-    "第 10 页 法院判决",
+    "第 13 页 法院判决",
   ),
   readableSlide(
     "13",
-    "第 13 页 判决内容一",
+    "第 14 页 判决内容一",
   ),
   readableSlide(
     "14",
-    "第 14 页 判决内容二",
+    "第 15 页 判决内容二",
   ),
   standardSlide("09"),
 ].map((slide, index) => ({

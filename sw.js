@@ -1,4 +1,4 @@
-const CACHE_NAME = "yellow-presentation-v23";
+const CACHE_NAME = "yellow-presentation-v24";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -16,6 +16,7 @@ const CORE_ASSETS = [
   "./assets/thumbs-webp/slide-07.webp",
   "./assets/thumbs-webp/slide-08.webp",
   "./assets/thumbs-webp/slide-09.webp",
+  "./assets/thumbs-webp/slide-latest.webp",
   "./assets/thumbs-webp/slide-insert-05.webp",
   "./assets/thumbs-webp/slide-insert-06.webp",
   "./assets/thumbs-webp/readable-13.webp?v=2",
